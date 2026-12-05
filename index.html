@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JOViX TECHNOLOGIES | Next-Gen Enterprise Software & AI Infrastructure</title>
+  <meta name="description" content="JOViX Technologies delivers cutting-edge software engineering, custom AI solutions, cloud infrastructure, and IT consultancy for scalable digital transformation.">
+  <meta name="keywords" content="JOViX Technologies, JOVIX Technologies, Software Engineering, AI Solutions, Cloud DevOps, Cybersecurity, IT Consulting">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mouse Cursor Glow Spotlight -->
+  <div class="mouse-cursor-glow" id="mouse-glow"></div>
+
+  <!-- Interactive Canvas Background -->
+  <canvas id="canvas-bg"></canvas>
+
+  <!-- Navigation Header -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo-wrapper" title="JOViX TECHNOLOGIES">
+        <img src="assets/images/logo.png" alt="JOViX TECHNOLOGIES Logo" class="brand-logo-img">
+      </a>
+
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#estimator" class="nav-link">Estimator</a></li>
+          <li><a href="#techstack" class="nav-link">Tech Stack</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" title="Toggle Light/Dark Theme">
+          <i class="fa-solid fa-moon" id="theme-icon"></i>
+        </button>
+        <a href="#contact" class="btn btn-primary">Book Consultation <i class="fa-solid fa-arrow-right"></i></a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge">
+              <span class="pulse-dot"></span> <span class="code-bracket">&lt;/&gt;</span> Intelligent Software Engineering
+            </div>
+            <h1 class="hero-title">
+              Architecting <span class="gradient-text">Intelligent Enterprise</span> Software & AI Infrastructure
+            </h1>
+            <p class="hero-desc">
+              JOViX Technologies empowers hyper-growth enterprises with resilient cloud microservices, custom AI models, high-concurrency web platforms, and zero-trust digital ecosystems.
+            </p>
+            <div class="hero-buttons">
+              <a href="#estimator" class="btn btn-primary"><i class="fa-solid fa-calculator"></i> Scope & Price Estimator</a>
+              <a href="#services" class="btn btn-outline"><i class="fa-solid fa-code"></i> Core Engineering Services</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-item">
+                <h3 class="counter" data-target="350">0</h3>
+                <p>Projects Delivered</p>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="99.9">0</h3>
+                <p>System Reliability</p>
+              </div>
+              <div class="stat-item">
+                <h3 class="counter" data-target="150">0</h3>
+                <p>Global Clients</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="code-preview-card">
+              <div class="code-card-header">
+                <div class="code-dots">
+                  <span class="code-dot red"></span>
+                  <span class="code-dot yellow"></span>
+                  <span class="code-dot green"></span>
+                </div>
+                <div class="code-card-title">jovix_core_engine.py</div>
+                <div style="font-size:0.75rem; color:var(--accent-cyan); font-family:var(--font-code);">&lt;/&gt; v2.8</div>
+              </div>
+              <div class="code-card-body">
+                <p><span class="code-comment"># JOViX Enterprise AI & Cloud Architecture</span></p>
+                <p><span class="code-keyword">class</span> <span class="code-func">JovixEngine</span>:</p>
+                <p style="padding-left:16px;"><span class="code-keyword">def</span> <span class="code-func">__init__</span>(self):</p>
+                <p style="padding-left:32px;">self.architecture = <span class="code-str">"Zero-Trust Microservices"</span></p>
+                <p style="padding-left:32px;">self.ai_agent = <span class="code-str">"Custom Fine-Tuned LLM"</span></p>
+                <p style="padding-left:32px;">self.uptime_sla = <span class="code-str">"99.999%"</span></p>
+                <br>
+                <p style="padding-left:16px;"><span class="code-keyword">async def</span> <span class="code-func">deploy_solution</span>(self, client_specs):</p>
+                <p style="padding-left:32px;"><span class="code-keyword">return await</span> self.ai_agent.orchestrate(client_specs)</p>
+              </div>
+            </div>
+            
+            <div class="floating-badge floating-badge-1">
+              <i class="fa-solid fa-code"></i>
+              <div>
+                <span>Clean Code Standard</span>
+                <small style="display:block; color: var(--text-muted); font-size:0.75rem;">100% Test Coverage</small>
+              </div>
+            </div>
+
+            <div class="floating-badge floating-badge-2">
+              <i class="fa-solid fa-shield-halved"></i>
+              <div>
+                <span>Enterprise Guard</span>
+                <small style="display:block; color: var(--text-muted); font-size:0.75rem;">ISO 27001 Certified</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Client Logo Showcase Banner -->
+        <div class="client-logo-bar">
+          <div class="client-logo-grid">
+            <div class="client-logo-item"><i class="fa-solid fa-bolt"></i> APEX GROUP</div>
+            <div class="client-logo-item"><i class="fa-solid fa-chart-line"></i> FINEDGE GLOBAL</div>
+            <div class="client-logo-item"><i class="fa-solid fa-heart-pulse"></i> HEALTHTECH</div>
+            <div class="client-logo-item"><i class="fa-solid fa-shield"></i> CYBERGRID</div>
+            <div class="client-logo-item"><i class="fa-solid fa-cloud"></i> CLOUDMESH</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <div class="section-tag"><i class="fa-solid fa-building"></i> About JOViX Technologies</div>
+            <h2 class="section-title">Driven By Code Excellence & Commercial Impact</h2>
+            <p class="section-subtitle" style="margin-left:0; margin-bottom:24px;">
+              JOViX Technologies is a premier software development and technology consultancy firm. We merge deep technical craftsmanship with modern software engineering principles to deliver software that scales effortlessly.
+            </p>
+
+            <!-- Tabbed Pillars -->
+            <div class="about-tab-buttons">
+              <button class="about-tab-btn active" onclick="switchAboutTab('mission')">Our Mission</button>
+              <button class="about-tab-btn" onclick="switchAboutTab('standards')">Code Standards</button>
+              <button class="about-tab-btn" onclick="switchAboutTab('delivery')">Global Delivery</button>
+            </div>
+
+            <div class="about-tab-content active" id="tab-mission">
+              <p style="color: var(--text-secondary); margin-bottom: 24px;">
+                Our mission is to accelerate corporate digital evolution by engineering software platforms that are fault-tolerant, intuitive, and future-proof against technological disruption.
+              </p>
+            </div>
+            <div class="about-tab-content" id="tab-standards">
+              <p style="color: var(--text-secondary); margin-bottom: 24px;">
+                We enforce strict peer-reviewed pull requests, continuous integration pipelines, automated static analysis, and Zero-Trust access control across every codebase.
+              </p>
+            </div>
+            <div class="about-tab-content" id="tab-delivery">
+              <p style="color: var(--text-secondary); margin-bottom: 24px;">
+                With agile teams spanning multiple timezone hubs, JOViX provides 24/7 continuous engineering, seamless daily communication, and transparent code visibility.
+              </p>
+            </div>
+
+            <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Schedule CTO Advisory</a>
+          </div>
+
+          <div class="about-features">
+            <div class="about-card">
+              <div class="about-icon"><i class="fa-solid fa-microchip"></i></div>
+              <h4>AI-Driven Architecture</h4>
+              <p>Custom LLMs, retrieval-augmented generation (RAG), and real-time automated predictive models.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+              <h4>DevOps & Cloud Scale</h4>
+              <p>Infrastructure as Code (Terraform), Kubernetes clusters, and automated zero-downtime CI/CD pipelines.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-icon"><i class="fa-solid fa-lock"></i></div>
+              <h4>Zero-Trust Security</h4>
+              <p>End-to-end data encryption, SOC2 readiness, penetration audits, and strict compliance enforcement.</p>
+            </div>
+            <div class="about-card">
+              <div class="about-icon"><i class="fa-solid fa-bolt"></i></div>
+              <h4>Agile Engineering</h4>
+              <p>Rapid bi-weekly sprint releases with transparent code repositories, automated testing, and 24/7 oversight.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services" style="background: rgba(9, 14, 32, 0.5);">
+      <div class="container">
+        <div style="text-align: center;">
+          <div class="section-tag"><i class="fa-solid fa-gears"></i> Core Capabilities</div>
+          <h2 class="section-title">High-Impact Technology Services</h2>
+          <p class="section-subtitle">Scalable technology solutions engineered for speed, security, and exponential business velocity.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon-wrapper"><i class="fa-solid fa-code"></i></div>
+              <span class="service-tag">Core Specialization</span>
+            </div>
+            <h3>Custom Enterprise Software</h3>
+            <p>High-throughput SaaS platforms, microservices architecture, and scalable web applications engineered with best-in-class frameworks.</p>
+            <div class="service-tags">
+              <span class="service-tag">React / Next.js</span>
+              <span class="service-tag">Node.js</span>
+              <span class="service-tag">Python / FastAPI</span>
+              <span class="service-tag">Go</span>
+            </div>
+            <a class="service-link" onclick="openServiceModal('Custom Enterprise Software', 'We craft robust full-stack software solutions tailored to your complex enterprise workflows. Our focus is on high scalability, clean maintainable code, and high availability.')">Learn Details <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon-wrapper"><i class="fa-solid fa-brain"></i></div>
+              <span class="service-tag">High Demand</span>
+            </div>
+            <h3>AI & Data Engineering</h3>
+            <p>Custom ML pipelines, natural language processing engines, intelligent AI agents, and automated computer vision models.</p>
+            <div class="service-tags">
+              <span class="service-tag">PyTorch</span>
+              <span class="service-tag">LangChain</span>
+              <span class="service-tag">OpenAI API</span>
+              <span class="service-tag">Vector DB</span>
+            </div>
+            <a class="service-link" onclick="openServiceModal('AI & Data Engineering', 'Integrate state-of-the-art AI into your software applications. We build custom RAG pipelines, fine-tuned LLMs, and predictive dashboards that drive automated intelligence.')">Learn Details <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon-wrapper"><i class="fa-solid fa-cloud"></i></div>
+              <span class="service-tag">Cloud Native</span>
+            </div>
+            <h3>Cloud & DevOps Infrastructure</h3>
+            <p>Cloud migration, automated infrastructure provisioning (Terraform), multi-region Kubernetes, and server cost trimming.</p>
+            <div class="service-tags">
+              <span class="service-tag">AWS / Azure</span>
+              <span class="service-tag">Docker</span>
+              <span class="service-tag">Kubernetes</span>
+              <span class="service-tag">Terraform</span>
+            </div>
+            <a class="service-link" onclick="openServiceModal('Cloud & DevOps Infrastructure', 'Migrate, optimize, and scale your infrastructure with confidence. We automate deployment pipelines, guarantee 99.99% uptime, and significantly trim cloud spending.')">Learn Details <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon-wrapper"><i class="fa-solid fa-mobile-screen"></i></div>
+              <span class="service-tag">Cross-Platform</span>
+            </div>
+            <h3>Mobile App Development</h3>
+            <p>Native-performance iOS and Android mobile applications with biometric security, offline sync, and fluid UX animations.</p>
+            <div class="service-tags">
+              <span class="service-tag">Flutter</span>
+              <span class="service-tag">React Native</span>
+              <span class="service-tag">iOS / Swift</span>
+              <span class="service-tag">Android / Kotlin</span>
+            </div>
+            <a class="service-link" onclick="openServiceModal('Mobile App Development', 'Deliver exceptional mobile experiences to your users. We build fast, beautiful cross-platform and native mobile apps with biometric security and offline sync capabilities.')">Learn Details <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon-wrapper"><i class="fa-solid fa-shield-cat"></i></div>
+              <span class="service-tag">Security Audit</span>
+            </div>
+            <h3>Cybersecurity & Compliance</h3>
+            <p>Penetration testing, security posture assessment, vulnerability remediation, SOC2 readiness, and Zero-Trust access control.</p>
+            <div class="service-tags">
+              <span class="service-tag">SOC2</span>
+              <span class="service-tag">OWASP Top 10</span>
+              <span class="service-tag">Zero-Trust</span>
+              <span class="service-tag">ISO 27001</span>
+            </div>
+            <a class="service-link" onclick="openServiceModal('Cybersecurity & Compliance', 'Protect your critical infrastructure and sensitive customer data against cyber threats. We conduct comprehensive vulnerability audits and enforce Zero-Trust access control.')">Learn Details <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="service-card">
+            <div class="service-header">
+              <div class="service-icon-wrapper"><i class="fa-solid fa-chart-line"></i></div>
+              <span class="service-tag">Strategic</span>
+            </div>
+            <h3>IT Strategy & CTO Advisory</h3>
+            <p>CTO-as-a-Service, legacy system modernization, software architecture reviews, and tech stack transition roadmapping.</p>
+            <div class="service-tags">
+              <span class="service-tag">Architecture</span>
+              <span class="service-tag">CTO Advisory</span>
+              <span class="service-tag">Refactoring</span>
+            </div>
+            <a class="service-link" onclick="openServiceModal('IT Strategy & CTO Advisory', 'Make informed technology investments with guidance from senior technology leaders. We help align software architecture with long-term commercial goals.')">Learn Details <i class="fa-solid fa-chevron-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Scope & Cost Estimator -->
+    <section class="section" id="estimator">
+      <div class="container">
+        <div style="text-align: center;">
+          <div class="section-tag"><i class="fa-solid fa-sliders"></i> Scope Tool</div>
+          <h2 class="section-title">Project Scope & Budget Estimator</h2>
+          <p class="section-subtitle">Select your technology requirements below to calculate instant timeframe and cost estimations.</p>
+        </div>
+
+        <div class="estimator-wrapper">
+          <div class="estimator-grid">
+            <div class="estimator-controls">
+              <!-- Step 1 -->
+              <div class="estimator-step">
+                <h4><span>1</span> Select Platform Type</h4>
+                <div class="option-grid" id="platform-options">
+                  <div class="option-card selected" data-value="web" data-cost="4000" data-time="4">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>Web Platform</span>
+                  </div>
+                  <div class="option-card" data-value="mobile" data-cost="5500" data-time="6">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <span>Mobile App</span>
+                  </div>
+                  <div class="option-card" data-value="ai" data-cost="7500" data-time="8">
+                    <i class="fa-solid fa-brain"></i>
+                    <span>AI Engine</span>
+                  </div>
+                  <div class="option-card" data-value="enterprise" data-cost="10000" data-time="10">
+                    <i class="fa-solid fa-building"></i>
+                    <span>Full Enterprise</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 2 -->
+              <div class="estimator-step">
+                <h4><span>2</span> Select Required Capabilities</h4>
+                <div class="option-grid" id="feature-options">
+                  <div class="option-card selected" data-value="auth" data-cost="800" data-time="1">
+                    <i class="fa-solid fa-user-lock"></i>
+                    <span>Auth & SSO</span>
+                  </div>
+                  <div class="option-card selected" data-value="payment" data-cost="1200" data-time="1">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <span>Payments</span>
+                  </div>
+                  <div class="option-card" data-value="analytics" data-cost="2000" data-time="2">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Analytics</span>
+                  </div>
+                  <div class="option-card" data-value="ai_bot" data-cost="3000" data-time="2">
+                    <i class="fa-solid fa-comments"></i>
+                    <span>AI Chat / RAG</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3 -->
+              <div class="estimator-step">
+                <h4><span>3</span> Infrastructure & SLA Level</h4>
+                <div class="option-grid" id="sla-options">
+                  <div class="option-card selected" data-value="standard" data-cost="1000" data-time="1">
+                    <i class="fa-solid fa-server"></i>
+                    <span>Standard Cloud</span>
+                  </div>
+                  <div class="option-card" data-value="devops" data-cost="2500" data-time="2">
+                    <i class="fa-solid fa-network-wired"></i>
+                    <span>DevOps Pipeline</span>
+                  </div>
+                  <div class="option-card" data-value="sla247" data-cost="4000" data-time="2">
+                    <i class="fa-solid fa-headset"></i>
+                    <span>24/7 Dedicated SLA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Summary Box -->
+            <div class="estimator-summary">
+              <div class="estimator-result">
+                <h3>Estimation Summary</h3>
+                <div class="result-item">
+                  <span>Selected Solution:</span>
+                  <span id="est-platform-name">Web Platform</span>
+                </div>
+                <div class="result-item">
+                  <span>Add-on Modules:</span>
+                  <span id="est-feature-count">2 Modules</span>
+                </div>
+                <div class="result-item">
+                  <span>Infrastructure:</span>
+                  <span id="est-sla-name">Standard Cloud</span>
+                </div>
+                <div class="result-item">
+                  <span>Est. Timeframe:</span>
+                  <span id="est-timeframe">5 - 7 Weeks</span>
+                </div>
+
+                <div class="price-estimate">
+                  <p>Estimated Budget Range</p>
+                  <h2 id="est-price">$6,000 - $8,000</h2>
+                </div>
+              </div>
+
+              <button class="btn btn-primary" style="width:100%;" onclick="useEstimationInForm()">
+                <i class="fa-solid fa-file-signature"></i> Apply Estimate & Inquire
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Matrix -->
+    <section class="section" id="techstack">
+      <div class="container">
+        <div style="text-align: center;">
+          <div class="section-tag"><i class="fa-solid fa-layer-group"></i> Engineering Stack</div>
+          <h2 class="section-title">Powered By Modern Frameworks</h2>
+          <p class="section-subtitle">We build with best-in-class programming languages, cloud providers, and databases.</p>
+        </div>
+
+        <div class="tech-tabs">
+          <button class="tech-tab active" data-category="all">All Stack</button>
+          <button class="tech-tab" data-category="frontend">Frontend & Mobile</button>
+          <button class="tech-tab" data-category="backend">Backend & DB</button>
+          <button class="tech-tab" data-category="ai">AI & Data</button>
+          <button class="tech-tab" data-category="cloud">Cloud & DevOps</button>
+        </div>
+
+        <div class="tech-grid" id="tech-grid">
+          <div class="tech-item" data-category="frontend">
+            <i class="fa-brands fa-react"></i>
+            <h5>React / Next.js</h5>
+            <span>Frontend</span>
+          </div>
+          <div class="tech-item" data-category="frontend">
+            <i class="fa-brands fa-vuejs"></i>
+            <h5>Vue 3 / Nuxt</h5>
+            <span>Frontend</span>
+          </div>
+          <div class="tech-item" data-category="frontend">
+            <i class="fa-brands fa-flutter"></i>
+            <h5>Flutter</h5>
+            <span>Mobile</span>
+          </div>
+          <div class="tech-item" data-category="backend">
+            <i class="fa-brands fa-node-js"></i>
+            <h5>Node.js / Express</h5>
+            <span>Backend</span>
+          </div>
+          <div class="tech-item" data-category="backend">
+            <i class="fa-brands fa-python"></i>
+            <h5>Python / FastAPI</h5>
+            <span>Backend & AI</span>
+          </div>
+          <div class="tech-item" data-category="backend">
+            <i class="fa-solid fa-database"></i>
+            <h5>PostgreSQL / Redis</h5>
+            <span>Database</span>
+          </div>
+          <div class="tech-item" data-category="ai">
+            <i class="fa-solid fa-brain"></i>
+            <h5>PyTorch & OpenAI</h5>
+            <span>AI / ML</span>
+          </div>
+          <div class="tech-item" data-category="cloud">
+            <i class="fa-brands fa-aws"></i>
+            <h5>Amazon Web Services</h5>
+            <span>Cloud</span>
+          </div>
+          <div class="tech-item" data-category="cloud">
+            <i class="fa-brands fa-docker"></i>
+            <h5>Docker & K8s</h5>
+            <span>Containers</span>
+          </div>
+          <div class="tech-item" data-category="cloud">
+            <i class="fa-solid fa-cubes"></i>
+            <h5>Terraform</h5>
+            <span>IaC</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section" id="portfolio" style="background: rgba(9, 14, 32, 0.5);">
+      <div class="container">
+        <div style="text-align: center;">
+          <div class="section-tag"><i class="fa-solid fa-trophy"></i> Featured Work</div>
+          <h2 class="section-title">JOViX Engineering Portfolio</h2>
+          <p class="section-subtitle">Take a look at high-concurrency systems delivered by JOViX Technologies.</p>
+        </div>
+
+        <div class="portfolio-grid">
+          <!-- Case 1 -->
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/images/project-ai.png" alt="AI Analytics Platform">
+              <div class="portfolio-overlay">
+                <button class="btn btn-primary" onclick="openPortfolioModal('Enterprise AI Predictive Analytics Suite', 'Built for a global logistics conglomerate, this AI suite forecasts supply chain bottlenecks with 94.8% accuracy, saving millions in delay costs.')">
+                  View Case Study
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">AI & Machine Learning</span>
+              <h3>Enterprise Predictive AI Platform</h3>
+              <p>Automated supply chain predictive analytics engine processing 10M+ daily events in real-time.</p>
+            </div>
+          </div>
+
+          <!-- Case 2 -->
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/images/project-cloud.png" alt="Cloud Infrastructure Management">
+              <div class="portfolio-overlay">
+                <button class="btn btn-primary" onclick="openPortfolioModal('Global Cloud Infrastructure Mesh', 'Re-architected legacy backend into serverless Kubernetes microservices on AWS, reducing server costs by 42% and achieving zero downtime during peak sales.')">
+                  View Case Study
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">DevOps & Cloud</span>
+              <h3>Global Cloud Infrastructure Mesh</h3>
+              <p>Scalable multi-region AWS cloud setup supporting 50,000+ concurrent active sessions.</p>
+            </div>
+          </div>
+
+          <!-- Case 3 -->
+          <div class="portfolio-card">
+            <div class="portfolio-img">
+              <img src="assets/images/project-fintech.png" alt="FinTech Mobile Banking Application">
+              <div class="portfolio-overlay">
+                <button class="btn btn-primary" onclick="openPortfolioModal('Next-Gen FinTech Payment Mobile App', 'A secure, biometric-enabled cross-platform mobile wallet handling micro-transactions and instant peer-to-peer crypto-fiat settlements.')">
+                  View Case Study
+                </button>
+              </div>
+            </div>
+            <div class="portfolio-info">
+              <span class="portfolio-tag">FinTech & Mobile</span>
+              <h3>Next-Gen Digital Payment App</h3>
+              <p>Biometric-secured iOS & Android mobile banking portal with micro-second transaction processing.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div style="text-align: center;">
+          <div class="section-tag"><i class="fa-solid fa-circle-question"></i> FAQ</div>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Common questions about partner engineering with JOViX Technologies.</p>
+        </div>
+
+        <div class="faq-wrapper">
+          <div class="faq-item active">
+            <div class="faq-header" onclick="toggleFaq(this)">
+              <span>How does JOViX handle Intellectual Property (IP) and Source Code ownership?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-content">
+              You own 100% of all source code, IP rights, architecture blueprints, and design assets. Upon project completion, full repository administrative access is handed directly to your team.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header" onclick="toggleFaq(this)">
+              <span>What is the typical sprint velocity and delivery timeline?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-content">
+              We operate in 2-week Agile sprints. Every sprint ends with a live demonstration, updated code commits in your GitHub/GitLab repository, and detailed sprint progress reports.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header" onclick="toggleFaq(this)">
+              <span>Can JOViX integrate with our existing in-house engineering team?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-content">
+              Yes! We offer dedicated team augmentation where senior JOViX developers embed seamlessly into your existing Jira/Slack workflows, participating in daily standups and code reviews.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <div class="faq-header" onclick="toggleFaq(this)">
+              <span>What post-launch support and SLA guarantees do you provide?</span>
+              <i class="fa-solid fa-chevron-down"></i>
+            </div>
+            <div class="faq-content">
+              We offer comprehensive 24/7 post-launch maintenance, bug fixes, security patch updates, and guaranteed 99.99% uptime SLAs backed by automated monitoring alerts.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials" style="background: rgba(9, 14, 32, 0.4);">
+      <div class="container">
+        <div style="text-align: center;">
+          <div class="section-tag"><i class="fa-solid fa-comments"></i> Endorsements</div>
+          <h2 class="section-title">Trusted By Engineering Leaders</h2>
+          <p class="section-subtitle">Here is what technology executives say about building with JOViX Technologies.</p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"JOViX Technologies transformed our legacy web system into a lightning-fast cloud native platform. Their engineering caliber is top-tier."</p>
+            <div class="client-profile">
+              <div class="client-avatar">SR</div>
+              <div class="client-details">
+                <h5>Syed Rahman</h5>
+                <span>CTO, Apex Retail Group</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"The custom AI prediction model JOViX built for us delivered measurable ROI within 30 days. Their team communicates transparently and executes rapidly."</p>
+            <div class="client-profile">
+              <div class="client-avatar">MK</div>
+              <div class="client-details">
+                <h5>Mahmud Khan</h5>
+                <span>Head of Data, FinEdge Global</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+            <p>"From initial UI/UX wireframes to deployment on AWS, JOViX handled every single detail with precision. Highly recommended technology partner!"</p>
+            <div class="client-profile">
+              <div class="client-avatar">TA</div>
+              <div class="client-details">
+                <h5>Tariq Ahmed</h5>
+                <span>Founder & CEO, HealthTech Solutions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Consultation Form -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-container">
+          <div class="contact-info-card">
+            <div>
+              <div class="section-tag"><i class="fa-solid fa-envelope"></i> Contact Us</div>
+              <h2 class="section-title" style="font-size: 2.2rem;">Let’s Build Something Remarkable Together</h2>
+              <p style="color: var(--text-secondary); margin-bottom: 24px;">
+                Ready to accelerate your technology roadmap? Schedule a free 30-minute consultation with senior architects at JOViX Technologies.
+              </p>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h5 style="font-size:1rem; margin-bottom:4px;">Global Office</h5>
+                <p style="color:var(--text-secondary); font-size:0.9rem;">Dhaka, Bangladesh & Remote Worldwide</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-envelope-open"></i></div>
+              <div>
+                <h5 style="font-size:1rem; margin-bottom:4px;">Direct Email</h5>
+                <p style="color:var(--text-secondary); font-size:0.9rem;">
+                  jovixtechnologies@gmail.com 
+                  <button class="btn btn-outline" style="padding:4px 10px; font-size:0.75rem; margin-left:8px;" onclick="copyEmailToClipboard()">Copy</button>
+                </p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <h5 style="font-size:1rem; margin-bottom:4px;">Direct Support Line</h5>
+                <p style="color:var(--text-secondary); font-size:0.9rem;">+880 1972-708036</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" class="form-control" placeholder="e.g. Tanvir Hasan" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Work Email Address *</label>
+              <input type="email" id="email" class="form-control" placeholder="e.g. tanvir@company.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="project-type">Project Requirement</label>
+              <select id="project-type" class="form-control">
+                <option value="Custom Software Development">Custom Software Development</option>
+                <option value="AI & Machine Learning">AI & Machine Learning Solutions</option>
+                <option value="Cloud Migration & DevOps">Cloud Migration & DevOps</option>
+                <option value="Mobile Application">Mobile Application (iOS/Android)</option>
+                <option value="Cybersecurity Audit">Cybersecurity Audit & Compliance</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Project Description / Specifications *</label>
+              <textarea id="message" class="form-control" placeholder="Tell us about your project requirements, target timeline, or technical challenges..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              <i class="fa-solid fa-paper-plane"></i> Submit Consultation Request
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo-wrapper" style="display:inline-flex; margin-bottom:16px;">
+            <img src="assets/images/logo.png" alt="JOViX TECHNOLOGIES Logo" class="brand-logo-img">
+          </a>
+          <p>JOViX Technologies is a premier software engineering enterprise delivering intelligent digital platforms, AI integration, and robust cloud infrastructure.</p>
+          <div class="social-links">
+            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Engineering</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Software Development</a></li>
+            <li><a href="#services">AI & Machine Learning</a></li>
+            <li><a href="#services">Cloud & DevOps</a></li>
+            <li><a href="#services">Mobile Applications</a></li>
+            <li><a href="#services">Cybersecurity Audit</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About JOViX</a></li>
+            <li><a href="#portfolio">Featured Work</a></li>
+            <li><a href="#estimator">Scope Estimator</a></li>
+            <li><a href="#techstack">Tech Stack</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Stay Connected</h4>
+          <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:16px;">Subscribe for engineering updates & technical articles.</p>
+          <div class="form-group" style="display:flex; gap:8px;">
+            <input type="email" class="form-control" placeholder="Enter work email..." style="padding:10px 14px;">
+            <button class="btn btn-primary" style="padding:10px 16px;"><i class="fa-solid fa-arrow-right"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 JOViX TECHNOLOGIES. All Rights Reserved. Engineered with Excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Generic Details Modal -->
+  <div class="modal" id="info-modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal('info-modal')"><i class="fa-solid fa-xmark"></i></button>
+      <h3 id="modal-title" style="margin-bottom:16px; font-size:1.5rem;" class="gradient-text">Modal Title</h3>
+      <p id="modal-description" style="color:var(--text-secondary); margin-bottom:24px; line-height:1.7;">Modal content details go here...</p>
+      <button class="btn btn-primary" onclick="closeModal('info-modal')">Close Window</button>
+    </div>
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
